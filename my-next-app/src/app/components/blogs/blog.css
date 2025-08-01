@@ -1,0 +1,35 @@
+/* blog.css */
+
+.blog-carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 100px; /* 20px */
+    padding-bottom: 0.5rem;
+    scrollbar-width: none; /* Firefox */
+  }
+  
+  .blog-carousel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+  
+  .blog-slide {
+    flex: 0 0 auto;
+    width: 280px; /* Adjust width to match your BlogCard layout */
+  }
+  
+  .blog-scroll-button {
+    background: #f1f1f1;
+    border: none;
+    border-radius: 9999px;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+  }
+  
+  .blog-scroll-button:hover {
+    background: #e2e2e2;
+  }
+  

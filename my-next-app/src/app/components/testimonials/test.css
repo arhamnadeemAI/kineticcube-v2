@@ -1,0 +1,29 @@
+/* test.css */
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #000; /* Very black arrow color */
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 9999px;
+  padding: 12px;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease;
+  top: 40%; /* vertically center */
+}
+
+.swiper-button-prev {
+  left: -20px !important;
+}
+
+.swiper-button-next {
+  right: -20px !important;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 16px;
+  font-weight: bold;
+}

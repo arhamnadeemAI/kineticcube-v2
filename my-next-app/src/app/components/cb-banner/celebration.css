@@ -1,0 +1,207 @@
+/* Container for the entire section */
+.celebration-section {
+    background-color: #ffffff;
+    padding: 4rem 1.5rem; /* Equivalent to py-16 px-6 */
+  }
+  
+  /* Main container to center content and apply flexbox */
+  .celebration-container {
+    max-width: 1280px; /* Equivalent to max-w-7xl */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 500px;
+    /* Use a consistent gap */
+    gap: 4rem; /* Adjusted gap to match the Figma design */
+  }
+  
+  /* On medium screens and up, change to a row layout */
+  @media (min-width: 768px) {
+    .celebration-container {
+      flex-direction: row;
+      align-items: center;
+      gap: 12rem; /* A larger gap for desktop to match the Figma */
+    }
+  }
+  
+  /* New CSS-based logo container */
+  .celebration-logo-container {
+    display: flex;
+    position: relative;
+    width: 250px;
+    height: 200px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Styling for the '1' */
+  .logo-1-container {
+    position: relative;
+    width: 200px;
+    height: 250px;
+    display: grid;
+    grid-template-columns: 80px 80px 80px;
+    grid-template-rows: 80px 80px 80px;
+    top: -25px;
+    left: -25px;
+  }
+  
+  .logo-block {
+    width: 80px;
+    height: 80px;
+    position: relative;
+  }
+  
+  .logo-1-green-corner {
+    background-color: #00e08f; /* Correct color from Figma */
+    border-top-left-radius: 50px;
+  }
+  
+  .logo-1-pink-square {
+    background-color: #ff68a5; /* Correct color from Figma */
+  }
+  
+  .logo-1-blue-square {
+    background-color: #00aaff; /* Correct color from Figma */
+    grid-row: 2;
+    grid-column: 2;
+  }
+  
+  .logo-1-red-rect {
+    background-color: #ff4d4d;
+    grid-row: 3;
+    grid-column: 1 / span 2;
+  }
+  
+  .logo-1-yellow-rect {
+    background-color: #ffcb00;
+    grid-row: 3;
+    grid-column: 2 / span 3;
+  }
+  
+  /* Styling for the '5' */
+  .logo-5-container {
+    position: relative;
+    width: 200px;
+    height: 250px;
+    display: grid;
+    grid-template-columns: 80px 80px;
+    grid-template-rows: 80px 80px 80px;
+    top: -25px;
+    left: -25px;
+  }
+  
+  .logo-5-green-square {
+    background-color: #00e08f; /* Correct color from Figma */
+  }
+  
+  .logo-5-yellow-corner {
+    background-color: #ffcb00; /* Correct color from Figma */
+    border-bottom-right-radius: 80px;
+  }
+  
+  .logo-5-red-square {
+    background-color: #ff4d4d; /* Correct color from Figma */
+    border-bottom-left-radius: 80px;
+  }
+  
+  .logo-5-purple-square {
+    background-color: #9b59b6; /* Correct color from Figma */
+    border-top-right-radius: 80px;
+  }
+  
+  .logo-5-pink-circle {
+    background-color: #ff68a5; /* Correct color from Figma */
+    border-radius: 50%;
+  }
+  
+  .logo-5-blue-corner {
+    background-color: #00aaff; /* Correct color from Figma */
+    border-bottom-right-radius: 80px;
+  }
+  
+  /* Content container styling */
+  .celebration-content-container {
+    text-align: center;
+    width: 108rem;
+  }
+  
+  /* On medium screens and up, align content to the left */
+  @media (min-width: 768px) {
+    .celebration-content-container {
+      text-align: left;
+    }
+  }
+  
+  /* Title styling */
+  .celebration-title {
+    font-size: 5.5rem !important; /* Equivalent to text-3xl */
+    line-height: 1.15;
+    font-weight: 600;
+    color: #1f2937; /* Equivalent to text-gray-900 */
+    margin-bottom: 1rem; /* Equivalent to mb-4 */
+  }
+  
+  /* Responsive font sizes for the title */
+  @media (min-width: 640px) {
+    .celebration-title {
+      font-size: 3rem; /* Equivalent to sm:text-4xl */
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .celebration-title {
+      font-size: 3.75rem; /* Equivalent to md:text-5xl */
+    }
+  }
+.sdiv
+{
+    width: 40rem;
+}
+  
+  
+  /* Brand text within title */
+  .celebration-brand-text {
+    color: #1f2937; /* Equivalent to text-gray-900 */
+  }
+  
+  /* Subtitle styling */
+  .celebration-subtitle {
+    color: #4b5563; /* Equivalent to text-gray-600 */
+    margin-bottom: 1.5rem; /* Equivalent to mb-6 */
+    line-height: 1.5;
+    font-size: 23px;
+  }
+  
+  /* Button styling */
+  .celebration-button {
+    display: inline-block;
+    border-radius: 9999px; /* Equivalent to rounded-full */
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb; /* Equivalent to border-gray-200 */
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Equivalent to shadow-sm */
+    padding: 0.75rem 1.5rem; /* Equivalent to px-6 py-3 */
+    font-size: 0.995rem; /* Equivalent to text-sm */
+    font-weight: 700;
+    color: #10b981; /* Equivalent to text-emerald-600 */
+    transition-property: background-color, box-shadow;
+    transition-duration: 0.2s;
+  }
+  
+  .celebration-button:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Equivalent to hover:shadow-md */
+    background-color: #f0fdf4; /* Equivalent to hover:bg-emerald-50 */
+  }
+  
+  /* Responsive hidden `<br>` tag */
+  .hidden-br {
+    display: none;
+  }
+  
+  @media (min-width: 768px) {
+    .hidden-br {
+      display: block;
+    }
+  }
+  
